@@ -1,0 +1,6 @@
+{
+  "name": "WichaDee - รวมรีวิววิชาเรียน",
+  "description": "เว็บแอปพลิเคชันรวมรีวิววิชาเรียนสำหรับนิสิตนักศึกษา ค้นหารีวิว แนวโน้มเกรด ระดับความยาก และคำแนะนำจากรุ่นพี่",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
